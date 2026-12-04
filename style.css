@@ -19,7 +19,7 @@ body {
 }
 
 header {
-  background: var(--turf);
+  background: var(--slate);
   color: var(--chalk);
   padding: 1.5rem 2rem;
 }
